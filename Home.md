@@ -1,0 +1,3 @@
+Welcome to the Student-Score-Logging-System wiki!
+Updated in 16.8.22,2:04
+I'm so tired now... 
